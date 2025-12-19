@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Task for (Application Form)</title>
+
+  </head>
+  <body>
+    <h1>Application Form</h1><br><br>
+    <form action="index1.html" method="get">
+      <label for="usr">First Name: </label><input required type="text" name="user" id="usr">
+      <label for="lstusr"> Last Name: </label><input required type="text" name="lstuser" id="lstusr"><br><br>
+      <label for="birth">Date of birth: </label><input type="date" name="date" id="birth" />
+      <label for="age"> Age: </label><input type="number" id="age" name="quantity" min="1" max="150"><br><br>
+     
+      <label for="gender">Gender: </label>
+    <select>
+      <option value="male">Male</option>
+      <option value="memale">Female</option>
+    </select>
+    <label for="email">Email Address: </label><input type="email" name="email" id="email" /><br><br>
+
+  <label>Positions Available: </label>
+  <input type="radio" id="html" name="fav_language" value="HTML">
+  <label for="html">Junior Developer  </label>
+  <input type="radio" id="css" name="fav_language" value="CSS">
+  <label for="css">Mid-Level Developer  </label>
+  <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+  <label for="javascript">Senior Developer  </label><br><br>
+  <label>Programming Languages: </label>
+  <input type="checkbox" id="option1" name="options" value="value1"><label for="option1">Java</label>
+  <input type="checkbox" id="option2" name="options" value="value2"><label for="option2">JavaScript</label>
+  <input type="checkbox" id="option3" name="options" value="value3"><label for="option3">Python</label><br><br>
+  <label for="pwd">Password: </label>
+  <input type="password" id="pwd" name="pwd">
+  <label for="pwd1">  Confirm Password: </label>
+  <input type="password" id="pwd1" name="pwd"><br><br>
+  <input type="submit" value="Submit"><input type="reset" value="Reset" style="margin-left: 10px;">
+  <br>  
+
+     </form>  
+  </body>
+</html>
+
